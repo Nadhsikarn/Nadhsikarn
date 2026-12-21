@@ -7,39 +7,39 @@
 
 I'm Nadhsikarn, a third-year Computer Science student at Thammasat University.
 
-- 💻 Interested in web development and data
+- 💻 Interested in web development, data, and AI
 - 🌱 Currently learning data analysis and machine learning with PySpark and scikit-learn
 - 🔎 Looking for an internship in web development or data
 
 ### Tech
 
 **Web**<br>
-<img src="https://img.shields.io/badge/HTML-21262D?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML">
-<img src="https://img.shields.io/badge/CSS-21262D?style=flat-square&logo=css&logoColor=7B6CF6" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-21262D?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-21262D?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-21262D?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Strapi-21262D?style=flat-square&logo=strapi&logoColor=8E75FF" alt="Strapi">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi">
 
 **Cloud & DevOps**<br>
-<img src="https://img.shields.io/badge/AWS-21262D?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMi41IDExYzUuNCA0LjIgMTMuMiA0LjYgMTkgLjgiLz48cGF0aCBkPSJNMTcuMiA5LjhsNC4zIDItMS42IDQuNCIvPjwvc3ZnPg==" alt="AWS">
-<img src="https://img.shields.io/badge/GitHub%20Actions-21262D?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Git-21262D?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMi41IDExYzUuNCA0LjIgMTMuMiA0LjYgMTkgLjgiLz48cGF0aCBkPSJNMTcuMiA5LjhsNC4zIDItMS42IDQuNCIvPjwvc3ZnPg==" alt="AWS">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 
 **Databases**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-21262D?style=flat-square&logo=postgresql&logoColor=699ECA" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-21262D?style=flat-square&logo=mysql&logoColor=F29111" alt="MySQL">
-<img src="https://img.shields.io/badge/SQLite-21262D?style=flat-square&logo=sqlite&logoColor=78B7E3" alt="SQLite">
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 
 **Data**<br>
-<img src="https://img.shields.io/badge/Python-21262D?style=flat-square&logo=python&logoColor=3776AB" alt="Python">
-<img src="https://img.shields.io/badge/pandas-21262D?style=flat-square&logo=pandas&logoColor=E70488" alt="pandas">
-<img src="https://img.shields.io/badge/PySpark-21262D?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="PySpark">
-<img src="https://img.shields.io/badge/Databricks-21262D?style=flat-square&logo=databricks&logoColor=FF3621" alt="Databricks">
-<img src="https://img.shields.io/badge/scikit--learn-21262D?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54" alt="Python">
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark">
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
 
 **Design**<br>
-<img src="https://img.shields.io/badge/Figma-21262D?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma">
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
 
 ### Projects
 
