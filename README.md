@@ -13,53 +13,18 @@ I'm Nadhsikarn, a third-year Computer Science student at Thammasat University.
 
 ### Tech
 
-**Web**<br>
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/Strapi-4945FF?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi">
-
-**Cloud & DevOps**<br>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMi41IDExYzUuNCA0LjIgMTMuMiA0LjYgMTkgLjgiLz48cGF0aCBkPSJNMTcuMiA5LjhsNC4zIDItMS42IDQuNCIvPjwvc3ZnPg==" alt="AWS">
-<img src="https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-
-**Databases**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-
-**Data**<br>
-<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=FFDD54" alt="Python">
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark">
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-
-**Design**<br>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg"><img src="assets/tech-light.svg" alt="Tech stack: web, cloud, databases, data, design, learning" width="100%"></picture>
 
 ### Projects
 
-**[ECTI Association Website](https://ecti-thailand.org)** — *Web Developer, TONKIT Lab*<br>
-A bilingual website for the ECTI Association of Thailand, built with Next.js, TypeScript, and Strapi to replace its old WordPress site.
-
-**[Teaching Compensation Claim System](https://github.com/Nantapoparm/CS_361_cookierun)** — *Front-End Developer & CI/CD*<br>
-A serverless claim system for teaching staff, built on AWS Lambda, RDS, and Cognito to replace paper and Excel forms.
-
-**[Labsarb](https://github.com/Nadhsikarn/CS232_Labsarb)** — *UX/UI Designer & Full-Stack Developer*<br>
-A serverless app that checks students' lab screenshots with Amazon Textract and Rekognition. 1st place in the course.
-
-**[VolunTU](https://github.com/Nadhsikarn/cs261-group9-100001)** — *Scrum Master & Front-End Developer*<br>
-A volunteer activity platform that connects Thammasat students with faculties and clubs, built with Spring Boot.
-
-**[Road Traffic Injury Analysis](https://github.com/Nadhsikarn/thailand-road-injury-analysis)** — *Data Analyst*<br>
-An analysis of about 3 million injury records in Thailand from 2018 to 2024, built with PySpark, Databricks, and scikit-learn.
-
-**[Jood Jood](https://github.com/galaestji/cs242-g10-toilet-finder)** — *Database & Data Collection*<br>
-A web app that finds the three nearest restrooms on campus, built with Python, SQLite, and Google Maps.
+<p>
+<a href="https://ecti-thailand.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-1-dark.svg"><img src="assets/proj-1-light.svg" alt="ECTI Association Website: A bilingual website for the ECTI Association of Thailand that replaced its old WordPress site." width="49%"></picture></a>
+<a href="https://github.com/Nantapoparm/CS_361_cookierun"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-2-dark.svg"><img src="assets/proj-2-light.svg" alt="Teaching Compensation Claim System: A serverless claim system for teaching staff that replaces paper and Excel forms." width="49%"></picture></a>
+<a href="https://github.com/Nadhsikarn/CS232_Labsarb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-3-dark.svg"><img src="assets/proj-3-light.svg" alt="Labsarb: A serverless app that checks students&#x27; lab screenshots automatically." width="49%"></picture></a>
+<a href="https://github.com/Nadhsikarn/cs261-group9-100001"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-4-dark.svg"><img src="assets/proj-4-light.svg" alt="VolunTU: A volunteer activity platform that connects Thammasat students with faculties and clubs." width="49%"></picture></a>
+<a href="https://github.com/Nadhsikarn/thailand-road-injury-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-5-dark.svg"><img src="assets/proj-5-light.svg" alt="Road Traffic Injury Analysis: An analysis of about 3 million injury records in Thailand from 2018 to 2024." width="49%"></picture></a>
+<a href="https://github.com/galaestji/cs242-g10-toilet-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-6-dark.svg"><img src="assets/proj-6-light.svg" alt="Jood Jood: A web app that finds the three nearest restrooms on campus." width="49%"></picture></a>
+</p>
 
 ### Training
 
