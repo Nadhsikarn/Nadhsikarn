@@ -5,7 +5,7 @@
 
 ### Hi, I'm Pim 👋
 
-I'm Nadhsikarn, a third-year Computer Science student at Thammasat University.
+Third-year Computer Science student at Thammasat University.
 
 - 💻 Interested in web development, data, and AI
 - 🌱 Currently learning data analysis and machine learning with PySpark and scikit-learn
